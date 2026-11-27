@@ -26,3 +26,41 @@
     <img src="https://img.shields.io/badge/DOWNLOAD_RELEASES-w--soft.pro-2563EB?style=for-the-badge&labelColor=1E293B" alt="Download Releases" />
   </a>
 </div>
+
+---
+
+## 🎛️ Core Architecture & Unlocked Capabilities
+
+<div align="center">
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🚀 LSFG 3.2.2 Frame Generation</h3>
+      <p>Multiply your framerate up to <b>4x</b> in games that lack native DLSS 3 or FSR 3 support. Ideal for 60FPS-locked titles, retro ports, and CPU-bound simulators.</p>
+      <code>Mode: X2 / X3 / X4</code> &nbsp; <code>API: DXGI / WGC</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔓 Zero-DRM Standalone Core</h3>
+      <p>Completely decoupled from Steamworks API. Runs as a lightweight portable process with stripped telemetry and zero background resource drain.</p>
+      <code>Steam: Not Required</code> &nbsp; <code>Offline: 100%</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💎 All-In Spatial Upscalers</h3>
+      <p>Render games at lower resolutions and upscale to crisp 1440p/4K using <b>LS1, AMD FSR, NVIDIA NIS, Integer Scaling</b>, or <b>Anime4K</b> for media & visual novels.</p>
+      <code>Sharpness: Custom</code> &nbsp; <code>HDR: Supported</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚡ Reflex & Anti-Lag Pipeline</h3>
+      <p>Engineered with a custom frame-pacing hook and "Allow Tearing" bypass to eliminate V-Sync stutter and keep input latency at competitive levels.</p>
+      <code>Sync: VRR / G-Sync</code> &nbsp; <code>Overhead: &lt;2%</code>
+    </td>
+  </tr>
+</table>
+</div>
+
+<!-- SEO: lossless scaling crack, lossless scaling free download, lossless scaling frame generation, LSFG 2.0 free, fps boost tool, lossless scaling unlocked, amd fsr, nvidia nis, windowed scaling, steam drm free, lossless scaling portable, frame gen mod -->
+
+
+
