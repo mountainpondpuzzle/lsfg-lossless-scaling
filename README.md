@@ -1,3 +1,9 @@
+<!-- Header -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,40:3d0814,75:d9381e,100:ffd000&height=180&section=header&text=LOSSLESS%20SCALING&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Frame%20Generation%20%E2%80%A2%20Spatial%20Upscaling%20Hub&descSize=15" width="100%"/>
+</div>
+
+
 <div align="center">
   
 <img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/b51eb43d-9daf-47cc-84ff-cb3b12647f88" />
@@ -65,5 +71,8 @@
 
 <!-- SEO: lossless scaling crack, lossless scaling free download, lossless scaling frame generation, LSFG 2.0 free, fps boost tool, lossless scaling unlocked, amd fsr, nvidia nis, windowed scaling, steam drm free, lossless scaling portable, frame gen mod -->
 
-
+<!-- Footer -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,40:3d0814,75:d9381e,100:ffd000&height=80&section=footer" width="100%"/>
+</div>
 
