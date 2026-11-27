@@ -8,13 +8,16 @@
 </div>
 
 ---
-
+<div align="center">
+  
 <p>
   <img src="https://img.shields.io/badge/BUILD-v3.2.2_LSFG_3.2-00e676?style=for-the-badge&logo=githubactions&logoColor=00e676&labelColor=090d11&color=002b1b">
   <img src="https://img.shields.io/badge/OS-WINDOWS_10_/_11_(64--BIT)-00f2fe?style=for-the-badge&logo=windows11&logoColor=00f2fe&labelColor=090d11&color=002233">
   <img src="https://img.shields.io/badge/DRM-STEAM_UNLOCKED-3fb950?style=for-the-badge&logo=steam&logoColor=3fb950&labelColor=090d11&color=0d2818">
   <img src="https://img.shields.io/badge/LATENCY-ULTRA_LOW-ff007f?style=for-the-badge&logo=speedtest&logoColor=ff007f&labelColor=090d11&color=2b0018">
 </p>
+
+</div>
 
 </div>
 <div align="center">
